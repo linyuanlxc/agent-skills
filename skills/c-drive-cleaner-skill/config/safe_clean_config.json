@@ -1,0 +1,158 @@
+{
+  "version": "1.5.0",
+  "defaultOutputLocation": "Desktop",
+  "largeFileThresholdMB": 1024,
+  "duplicateFileThresholdMB": 100,
+  "longPathWarningLength": 240,
+  "skipReparsePoints": true,
+  "enableDryRunByDefault": true,
+  "protectedUserPaths": [
+  ],
+
+  "safeCleanTargets": [
+    {
+      "name": "User Temp",
+      "path": "%TEMP%",
+      "risk": "low",
+      "description": "当前用户临时文件目录，通常可以清理。"
+    },
+    {
+      "name": "Windows Temp",
+      "path": "C:\\Windows\\Temp",
+      "risk": "medium",
+      "requiresAdmin": true,
+      "description": "Windows 临时文件目录，部分文件可能被系统占用。"
+    },
+    {
+      "name": "Recycle Bin",
+      "path": "RecycleBin",
+      "risk": "medium",
+      "description": "回收站内容，清理前请确认没有需要恢复的文件。"
+    },
+    {
+      "name": "Windows Update Download Cache",
+      "path": "C:\\Windows\\SoftwareDistribution\\Download",
+      "risk": "medium",
+      "requiresAdmin": true,
+      "description": "Windows 更新下载缓存，清理后不影响已安装更新，但可能需要重新下载更新文件。"
+    }
+  ],
+
+  "scanTargets": [
+    {
+      "name": "Downloads",
+      "path": "%USERPROFILE%\\Downloads",
+      "category": "movable",
+      "description": "下载目录，通常包含安装包、压缩包和临时下载文件。"
+    },
+    {
+      "name": "Desktop",
+      "path": "%USERPROFILE%\\Desktop",
+      "category": "movable",
+      "description": "桌面目录，适合识别大文件，但不建议自动删除。"
+    },
+    {
+      "name": "Documents",
+      "path": "%USERPROFILE%\\Documents",
+      "category": "movable",
+      "description": "文档目录，只分析，不自动删除。"
+    },
+    {
+      "name": "Pictures",
+      "path": "%USERPROFILE%\\Pictures",
+      "category": "movable",
+      "description": "图片目录，只分析，不自动删除。"
+    },
+    {
+      "name": "Videos",
+      "path": "%USERPROFILE%\\Videos",
+      "category": "movable",
+      "description": "视频目录，通常适合迁移到其他盘。"
+    }
+  ],
+
+  "specialAppTargets": [
+    {
+      "name": "WeChat Files",
+      "possiblePaths": [
+        "%USERPROFILE%\\Documents\\WeChat Files",
+        "%USERPROFILE%\\AppData\\Roaming\\Tencent\\WeChat"
+      ],
+      "category": "change_settings_first",
+      "description": "微信文件不建议直接剪切，建议先在微信设置中修改文件保存路径。"
+    },
+    {
+      "name": "QQ Files",
+      "possiblePaths": [
+        "%USERPROFILE%\\Documents\\Tencent Files"
+      ],
+      "category": "change_settings_first",
+      "description": "QQ 文件建议先在 QQ 设置中修改保存路径。"
+    },
+    {
+      "name": "OneDrive",
+      "possiblePaths": [
+        "%USERPROFILE%\\OneDrive"
+      ],
+      "category": "change_settings_first",
+      "description": "OneDrive 同步目录不建议直接移动，应先在 OneDrive 设置中取消链接或更改位置。"
+    }
+  ],
+
+  "developerTargets": [
+    {
+      "name": "npm cache",
+      "path": "%USERPROFILE%\\AppData\\Local\\npm-cache",
+      "category": "safe_clean_or_reconfigure",
+      "description": "npm 缓存可清理，删除后下次安装依赖会重新下载。"
+    },
+    {
+      "name": "pip cache",
+      "path": "%USERPROFILE%\\AppData\\Local\\pip\\Cache",
+      "category": "safe_clean_or_reconfigure",
+      "description": "pip 缓存可清理，删除后下次安装包会重新下载。"
+    },
+    {
+      "name": "conda",
+      "path": "%USERPROFILE%\\.conda",
+      "category": "change_settings_first",
+      "description": "conda 环境不建议直接移动，建议通过 conda 配置或重新创建环境处理。"
+    }
+  ],
+
+  "neverTouchPaths": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\ProgramData",
+    "C:\\System Volume Information",
+    "C:\\Recovery",
+    "C:\\Windows\\System32",
+    "C:\\Windows\\WinSxS"
+  ],
+
+  "neverTouchFiles": [
+    "pagefile.sys",
+    "hiberfil.sys",
+    "swapfile.sys",
+    "ext4.vhdx"
+  ],
+
+  "processWarnings": [
+    "WeChat",
+    "QQ",
+    "chrome",
+    "msedge",
+    "firefox",
+    "Code",
+    "OneDrive",
+    "Docker Desktop",
+    "com.docker.backend"
+  ],
+
+  "log": {
+    "enabled": true,
+    "directory": "%USERPROFILE%\\Desktop\\c_drive_cleaner_logs",
+    "level": "info"
+  }
+}

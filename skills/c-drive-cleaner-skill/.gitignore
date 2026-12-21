@@ -1,0 +1,24 @@
+# Logs
+*.log
+logs/
+c_drive_cleaner_logs/
+
+# Generated reports
+c_drive_classified_review_plan.txt
+c_drive_move_plan.txt
+c_drive_safe_move_preview.ps1
+c_drive_full_report.txt
+duplicate_files_report.txt
+
+# PowerShell temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
