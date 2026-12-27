@@ -1,0 +1,715 @@
+{
+  "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "13c-metabolic-flux",
+      "sourcePath": "skills/13c-metabolic-flux"
+    },
+    {
+      "name": "adaptyv",
+      "sourcePath": "skills/adaptyv"
+    },
+    {
+      "name": "aeon",
+      "sourcePath": "skills/aeon"
+    },
+    {
+      "name": "alphagenome",
+      "sourcePath": "skills/alphagenome"
+    },
+    {
+      "name": "analytical-method-validation",
+      "sourcePath": "skills/analytical-method-validation"
+    },
+    {
+      "name": "anndata",
+      "sourcePath": "skills/anndata"
+    },
+    {
+      "name": "arbor",
+      "sourcePath": "skills/arbor"
+    },
+    {
+      "name": "arboreto",
+      "sourcePath": "skills/arboreto"
+    },
+    {
+      "name": "astropy",
+      "sourcePath": "skills/astropy"
+    },
+    {
+      "name": "autoskill",
+      "sourcePath": "skills/autoskill"
+    },
+    {
+      "name": "benchling-integration",
+      "sourcePath": "skills/benchling-integration"
+    },
+    {
+      "name": "bgpt-paper-search",
+      "sourcePath": "skills/bgpt-paper-search"
+    },
+    {
+      "name": "bids",
+      "sourcePath": "skills/bids"
+    },
+    {
+      "name": "biopython",
+      "sourcePath": "skills/biopython"
+    },
+    {
+      "name": "bioservices",
+      "sourcePath": "skills/bioservices"
+    },
+    {
+      "name": "bulk-rnaseq",
+      "sourcePath": "skills/bulk-rnaseq"
+    },
+    {
+      "name": "cantera",
+      "sourcePath": "skills/cantera"
+    },
+    {
+      "name": "cellprofiler",
+      "sourcePath": "skills/cellprofiler"
+    },
+    {
+      "name": "cellxgene-census",
+      "sourcePath": "skills/cellxgene-census"
+    },
+    {
+      "name": "cirq",
+      "sourcePath": "skills/cirq"
+    },
+    {
+      "name": "citation-management",
+      "sourcePath": "skills/citation-management"
+    },
+    {
+      "name": "clinical-decision-support",
+      "sourcePath": "skills/clinical-decision-support"
+    },
+    {
+      "name": "clinical-reports",
+      "sourcePath": "skills/clinical-reports"
+    },
+    {
+      "name": "cobrapy",
+      "sourcePath": "skills/cobrapy"
+    },
+    {
+      "name": "consciousness-council",
+      "sourcePath": "skills/consciousness-council"
+    },
+    {
+      "name": "dask",
+      "sourcePath": "skills/dask"
+    },
+    {
+      "name": "database-lookup",
+      "sourcePath": "skills/database-lookup"
+    },
+    {
+      "name": "datalad",
+      "sourcePath": "skills/datalad"
+    },
+    {
+      "name": "datamol",
+      "sourcePath": "skills/datamol"
+    },
+    {
+      "name": "deepchem",
+      "sourcePath": "skills/deepchem"
+    },
+    {
+      "name": "deepspot-m",
+      "sourcePath": "skills/deepspot-m"
+    },
+    {
+      "name": "deeptools",
+      "sourcePath": "skills/deeptools"
+    },
+    {
+      "name": "depmap",
+      "sourcePath": "skills/depmap"
+    },
+    {
+      "name": "dhdna-profiler",
+      "sourcePath": "skills/dhdna-profiler"
+    },
+    {
+      "name": "diffdock",
+      "sourcePath": "skills/diffdock"
+    },
+    {
+      "name": "dnanexus-integration",
+      "sourcePath": "skills/dnanexus-integration"
+    },
+    {
+      "name": "esm",
+      "sourcePath": "skills/esm"
+    },
+    {
+      "name": "etetoolkit",
+      "sourcePath": "skills/etetoolkit"
+    },
+    {
+      "name": "exa-search",
+      "sourcePath": "skills/exa-search"
+    },
+    {
+      "name": "experimental-design",
+      "sourcePath": "skills/experimental-design"
+    },
+    {
+      "name": "exploratory-data-analysis",
+      "sourcePath": "skills/exploratory-data-analysis"
+    },
+    {
+      "name": "fictiv",
+      "sourcePath": "skills/fictiv"
+    },
+    {
+      "name": "flowio",
+      "sourcePath": "skills/flowio"
+    },
+    {
+      "name": "flowkit",
+      "sourcePath": "skills/flowkit"
+    },
+    {
+      "name": "fluidsim",
+      "sourcePath": "skills/fluidsim"
+    },
+    {
+      "name": "folklore-variant-evidence",
+      "sourcePath": "skills/folklore-variant-evidence"
+    },
+    {
+      "name": "generate-image",
+      "sourcePath": "skills/generate-image"
+    },
+    {
+      "name": "geniml",
+      "sourcePath": "skills/geniml"
+    },
+    {
+      "name": "genomic-coordinates",
+      "sourcePath": "skills/genomic-coordinates"
+    },
+    {
+      "name": "genomic-intelligence",
+      "sourcePath": "skills/genomic-intelligence"
+    },
+    {
+      "name": "geomaster",
+      "sourcePath": "skills/geomaster"
+    },
+    {
+      "name": "geopandas",
+      "sourcePath": "skills/geopandas"
+    },
+    {
+      "name": "get-available-resources",
+      "sourcePath": "skills/get-available-resources"
+    },
+    {
+      "name": "gget",
+      "sourcePath": "skills/gget"
+    },
+    {
+      "name": "ginkgo-cloud-lab",
+      "sourcePath": "skills/ginkgo-cloud-lab"
+    },
+    {
+      "name": "glycoengineering",
+      "sourcePath": "skills/glycoengineering"
+    },
+    {
+      "name": "gtars",
+      "sourcePath": "skills/gtars"
+    },
+    {
+      "name": "histolab",
+      "sourcePath": "skills/histolab"
+    },
+    {
+      "name": "hugging-science",
+      "sourcePath": "skills/hugging-science"
+    },
+    {
+      "name": "hypogenic",
+      "sourcePath": "skills/hypogenic"
+    },
+    {
+      "name": "hypothesis-generation",
+      "sourcePath": "skills/hypothesis-generation"
+    },
+    {
+      "name": "imaging-data-commons",
+      "sourcePath": "skills/imaging-data-commons"
+    },
+    {
+      "name": "infographics",
+      "sourcePath": "skills/infographics"
+    },
+    {
+      "name": "iso-standards-readiness",
+      "sourcePath": "skills/iso-standards-readiness"
+    },
+    {
+      "name": "lab-hardware-cad",
+      "sourcePath": "skills/lab-hardware-cad"
+    },
+    {
+      "name": "labarchive-integration",
+      "sourcePath": "skills/labarchive-integration"
+    },
+    {
+      "name": "lamindb",
+      "sourcePath": "skills/lamindb"
+    },
+    {
+      "name": "latchbio-integration",
+      "sourcePath": "skills/latchbio-integration"
+    },
+    {
+      "name": "latex-posters",
+      "sourcePath": "skills/latex-posters"
+    },
+    {
+      "name": "liteparse",
+      "sourcePath": "skills/liteparse"
+    },
+    {
+      "name": "literature-review",
+      "sourcePath": "skills/literature-review"
+    },
+    {
+      "name": "mageck",
+      "sourcePath": "skills/mageck"
+    },
+    {
+      "name": "marine-carbonate-chemistry",
+      "sourcePath": "skills/marine-carbonate-chemistry"
+    },
+    {
+      "name": "markdown-mermaid-writing",
+      "sourcePath": "skills/markdown-mermaid-writing"
+    },
+    {
+      "name": "market-research-reports",
+      "sourcePath": "skills/market-research-reports"
+    },
+    {
+      "name": "markitdown",
+      "sourcePath": "skills/markitdown"
+    },
+    {
+      "name": "matchms",
+      "sourcePath": "skills/matchms"
+    },
+    {
+      "name": "matlab",
+      "sourcePath": "skills/matlab"
+    },
+    {
+      "name": "matplotlib",
+      "sourcePath": "skills/matplotlib"
+    },
+    {
+      "name": "medchem",
+      "sourcePath": "skills/medchem"
+    },
+    {
+      "name": "modal",
+      "sourcePath": "skills/modal"
+    },
+    {
+      "name": "molecular-dynamics",
+      "sourcePath": "skills/molecular-dynamics"
+    },
+    {
+      "name": "molfeat",
+      "sourcePath": "skills/molfeat"
+    },
+    {
+      "name": "ncats-arax",
+      "sourcePath": "skills/ncats-arax"
+    },
+    {
+      "name": "networkx",
+      "sourcePath": "skills/networkx"
+    },
+    {
+      "name": "neurokit2",
+      "sourcePath": "skills/neurokit2"
+    },
+    {
+      "name": "neuropixels-analysis",
+      "sourcePath": "skills/neuropixels-analysis"
+    },
+    {
+      "name": "nextflow",
+      "sourcePath": "skills/nextflow"
+    },
+    {
+      "name": "nmrglue",
+      "sourcePath": "skills/nmrglue"
+    },
+    {
+      "name": "nwb-conversion",
+      "sourcePath": "skills/nwb-conversion"
+    },
+    {
+      "name": "omero-integration",
+      "sourcePath": "skills/omero-integration"
+    },
+    {
+      "name": "onekgpd",
+      "sourcePath": "skills/onekgpd"
+    },
+    {
+      "name": "ontology-term-resolution",
+      "sourcePath": "skills/ontology-term-resolution"
+    },
+    {
+      "name": "open-notebook",
+      "sourcePath": "skills/open-notebook"
+    },
+    {
+      "name": "openpiv",
+      "sourcePath": "skills/openpiv"
+    },
+    {
+      "name": "opentrons-integration",
+      "sourcePath": "skills/opentrons-integration"
+    },
+    {
+      "name": "optimize-for-gpu",
+      "sourcePath": "skills/optimize-for-gpu"
+    },
+    {
+      "name": "pacsomatic",
+      "sourcePath": "skills/pacsomatic"
+    },
+    {
+      "name": "paper-lookup",
+      "sourcePath": "skills/paper-lookup"
+    },
+    {
+      "name": "paperclip",
+      "sourcePath": "skills/paperclip"
+    },
+    {
+      "name": "paperzilla",
+      "sourcePath": "skills/paperzilla"
+    },
+    {
+      "name": "parallel-web",
+      "sourcePath": "skills/parallel-web"
+    },
+    {
+      "name": "pathml",
+      "sourcePath": "skills/pathml"
+    },
+    {
+      "name": "pathogen-variant-surveillance",
+      "sourcePath": "skills/pathogen-variant-surveillance"
+    },
+    {
+      "name": "pathway-enrichment",
+      "sourcePath": "skills/pathway-enrichment"
+    },
+    {
+      "name": "peer-review",
+      "sourcePath": "skills/peer-review"
+    },
+    {
+      "name": "pennylane",
+      "sourcePath": "skills/pennylane"
+    },
+    {
+      "name": "phylogenetics",
+      "sourcePath": "skills/phylogenetics"
+    },
+    {
+      "name": "pi-agent",
+      "sourcePath": "skills/pi-agent"
+    },
+    {
+      "name": "pkpd-modeling",
+      "sourcePath": "skills/pkpd-modeling"
+    },
+    {
+      "name": "polars-bio",
+      "sourcePath": "skills/polars-bio"
+    },
+    {
+      "name": "polars",
+      "sourcePath": "skills/polars"
+    },
+    {
+      "name": "pptx-posters",
+      "sourcePath": "skills/pptx-posters"
+    },
+    {
+      "name": "primekg",
+      "sourcePath": "skills/primekg"
+    },
+    {
+      "name": "primer-design",
+      "sourcePath": "skills/primer-design"
+    },
+    {
+      "name": "protocolsio-integration",
+      "sourcePath": "skills/protocolsio-integration"
+    },
+    {
+      "name": "pufferlib",
+      "sourcePath": "skills/pufferlib"
+    },
+    {
+      "name": "pybamm",
+      "sourcePath": "skills/pybamm"
+    },
+    {
+      "name": "pycalphad",
+      "sourcePath": "skills/pycalphad"
+    },
+    {
+      "name": "pydeseq2",
+      "sourcePath": "skills/pydeseq2"
+    },
+    {
+      "name": "pydicom",
+      "sourcePath": "skills/pydicom"
+    },
+    {
+      "name": "pyhealth",
+      "sourcePath": "skills/pyhealth"
+    },
+    {
+      "name": "pylabrobot",
+      "sourcePath": "skills/pylabrobot"
+    },
+    {
+      "name": "pymatgen",
+      "sourcePath": "skills/pymatgen"
+    },
+    {
+      "name": "pymc",
+      "sourcePath": "skills/pymc"
+    },
+    {
+      "name": "pymoo",
+      "sourcePath": "skills/pymoo"
+    },
+    {
+      "name": "pyopenms",
+      "sourcePath": "skills/pyopenms"
+    },
+    {
+      "name": "pysam",
+      "sourcePath": "skills/pysam"
+    },
+    {
+      "name": "pytdc",
+      "sourcePath": "skills/pytdc"
+    },
+    {
+      "name": "pytorch-lightning",
+      "sourcePath": "skills/pytorch-lightning"
+    },
+    {
+      "name": "pyzotero",
+      "sourcePath": "skills/pyzotero"
+    },
+    {
+      "name": "qiime2-amplicon",
+      "sourcePath": "skills/qiime2-amplicon"
+    },
+    {
+      "name": "qiskit",
+      "sourcePath": "skills/qiskit"
+    },
+    {
+      "name": "qutip",
+      "sourcePath": "skills/qutip"
+    },
+    {
+      "name": "rdkit",
+      "sourcePath": "skills/rdkit"
+    },
+    {
+      "name": "relion",
+      "sourcePath": "skills/relion"
+    },
+    {
+      "name": "relsa-severity-assessment",
+      "sourcePath": "skills/relsa-severity-assessment"
+    },
+    {
+      "name": "research-grants",
+      "sourcePath": "skills/research-grants"
+    },
+    {
+      "name": "research-lookup",
+      "sourcePath": "skills/research-lookup"
+    },
+    {
+      "name": "rowan",
+      "sourcePath": "skills/rowan"
+    },
+    {
+      "name": "scanpy",
+      "sourcePath": "skills/scanpy"
+    },
+    {
+      "name": "scholar-evaluation",
+      "sourcePath": "skills/scholar-evaluation"
+    },
+    {
+      "name": "scientific-brainstorming",
+      "sourcePath": "skills/scientific-brainstorming"
+    },
+    {
+      "name": "scientific-critical-thinking",
+      "sourcePath": "skills/scientific-critical-thinking"
+    },
+    {
+      "name": "scientific-schematics",
+      "sourcePath": "skills/scientific-schematics"
+    },
+    {
+      "name": "scientific-slides",
+      "sourcePath": "skills/scientific-slides"
+    },
+    {
+      "name": "scientific-visualization",
+      "sourcePath": "skills/scientific-visualization"
+    },
+    {
+      "name": "scientific-writing",
+      "sourcePath": "skills/scientific-writing"
+    },
+    {
+      "name": "scikit-bio",
+      "sourcePath": "skills/scikit-bio"
+    },
+    {
+      "name": "scikit-learn",
+      "sourcePath": "skills/scikit-learn"
+    },
+    {
+      "name": "scikit-survival",
+      "sourcePath": "skills/scikit-survival"
+    },
+    {
+      "name": "scvelo",
+      "sourcePath": "skills/scvelo"
+    },
+    {
+      "name": "scvi-tools",
+      "sourcePath": "skills/scvi-tools"
+    },
+    {
+      "name": "seaborn",
+      "sourcePath": "skills/seaborn"
+    },
+    {
+      "name": "shap",
+      "sourcePath": "skills/shap"
+    },
+    {
+      "name": "simpy",
+      "sourcePath": "skills/simpy"
+    },
+    {
+      "name": "stable-baselines3",
+      "sourcePath": "skills/stable-baselines3"
+    },
+    {
+      "name": "statistical-analysis",
+      "sourcePath": "skills/statistical-analysis"
+    },
+    {
+      "name": "statistical-power",
+      "sourcePath": "skills/statistical-power"
+    },
+    {
+      "name": "statsmodels",
+      "sourcePath": "skills/statsmodels"
+    },
+    {
+      "name": "sympy",
+      "sourcePath": "skills/sympy"
+    },
+    {
+      "name": "tamarind",
+      "sourcePath": "skills/tamarind"
+    },
+    {
+      "name": "tellurium",
+      "sourcePath": "skills/tellurium"
+    },
+    {
+      "name": "tiledbvcf",
+      "sourcePath": "skills/tiledbvcf"
+    },
+    {
+      "name": "timesfm-forecasting",
+      "sourcePath": "skills/timesfm-forecasting"
+    },
+    {
+      "name": "torch-geometric",
+      "sourcePath": "skills/torch-geometric"
+    },
+    {
+      "name": "torchdrug",
+      "sourcePath": "skills/torchdrug"
+    },
+    {
+      "name": "transformers",
+      "sourcePath": "skills/transformers"
+    },
+    {
+      "name": "treatment-plans",
+      "sourcePath": "skills/treatment-plans"
+    },
+    {
+      "name": "umap-learn",
+      "sourcePath": "skills/umap-learn"
+    },
+    {
+      "name": "uncertainty-and-units",
+      "sourcePath": "skills/uncertainty-and-units"
+    },
+    {
+      "name": "usfiscaldata",
+      "sourcePath": "skills/usfiscaldata"
+    },
+    {
+      "name": "vaex",
+      "sourcePath": "skills/vaex"
+    },
+    {
+      "name": "venue-templates",
+      "sourcePath": "skills/venue-templates"
+    },
+    {
+      "name": "waypoint-bio",
+      "sourcePath": "skills/waypoint-bio"
+    },
+    {
+      "name": "what-if-oracle",
+      "sourcePath": "skills/what-if-oracle"
+    },
+    {
+      "name": "zarr-python",
+      "sourcePath": "skills/zarr-python"
+    }
+  ]
+}
